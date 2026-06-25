@@ -1,0 +1,37 @@
+{
+  "name": "isura-carhire-backend",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/belio39/isura-carhire-backend#readme",
+  "bugs": {
+    "url": "https://github.com/belio39/isura-carhire-backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/belio39/isura-carhire-backend.git"
+  },
+  "license": "ISC",
+  "author": "Dennis Belio",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "nodemon --exec tsx src/index.ts",
+    "clean": "rm -rf dist",
+    "build": "pnpm clean && tsc",
+    "start": "node dist/index.js",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.7.2",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.0.0",
+    "nodemon": "^3.1.14",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
